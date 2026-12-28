@@ -8,901 +8,6 @@
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
       "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 1925.0,
-        "coordinate_source": "ungef\u00e4hr Riederalp Mitte; bei Bedarf mit map.geo.admin.ch pr\u00e4zisieren",
-        "id": "riederalp",
-        "kind": "point",
-        "label": "Riederalp",
-        "latitude": 46.3815,
-        "longitude": 8.0262,
-        "treatment": "adjusted"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T11:55:00.000000000Z",
-        "2026-12-27T11:55:00.000000000Z"
-      ],
-      "peak_window_start_utc": "2026-12-27T11:55:00.000000000Z",
-      "quality_flag": 84,
-      "reasons": [],
-      "selected_cells": 1,
-      "source_cells": [
-        192565
-      ],
-      "source_point": {
-        "altitude_difference_m": -113.38557577133179,
-        "altitude_m": 1811.6144242286682,
-        "cell": 192565,
-        "latitude": 46.38397216796875,
-        "longitude": 8.010158896446228
-      },
-      "status": "ok",
-      "support_uvi_median": 0.9797020028853837,
-      "support_uvi_range": [
-        0.9797020028853837,
-        0.9797020028853837
-      ],
-      "uvi": 0.9797020028853837,
-      "valid_cells": 1,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "adjusted_point_daily_maximum",
-      "category": "low",
-      "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 2333.0,
-        "coordinate_source": "Bergstation Moosfluhbahn",
-        "id": "moosfluh",
-        "kind": "point",
-        "label": "Moosfluh",
-        "latitude": 46.396046,
-        "longitude": 8.048356,
-        "treatment": "adjusted"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T11:15:00.000000000Z",
-        "2026-12-27T11:15:00.000000000Z"
-      ],
-      "peak_window_start_utc": "2026-12-27T11:15:00.000000000Z",
-      "quality_flag": 84,
-      "reasons": [],
-      "selected_cells": 1,
-      "source_cells": [
-        192554
-      ],
-      "source_point": {
-        "altitude_difference_m": -310.1355757713318,
-        "altitude_m": 2022.8644242286682,
-        "cell": 192554,
-        "latitude": 46.39154052734375,
-        "longitude": 8.047756552696228
-      },
-      "status": "ok",
-      "support_uvi_median": 1.0303453896259913,
-      "support_uvi_range": [
-        1.0303453896259913,
-        1.0303453896259913
-      ],
-      "uvi": 1.0303453896259913,
-      "valid_cells": 1,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "p90_of_native_cell_daily_maxima",
-      "category": "low",
-      "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 2000.0,
-        "bbox": [
-          7.0,
-          45.9,
-          8.4,
-          46.4
-        ],
-        "boundary_source": "Box aus dem icon-uv-Kartenbeispiel",
-        "id": "walliser_alpen_2000",
-        "kind": "region_altitude",
-        "label": "Walliser Alpen"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T10:45:00.000000000Z",
-        "2026-12-27T12:00:00.000000000Z"
-      ],
-      "quality_flag": 69,
-      "reasons": [],
-      "selected_cells": 241,
-      "source_cells": [
-        183770,
-        186835,
-        186856,
-        186870,
-        186871,
-        186876,
-        186877,
-        186878,
-        186879,
-        186880,
-        186881,
-        188251,
-        188933,
-        188942,
-        188943,
-        190472,
-        190515,
-        190792,
-        190797,
-        190798,
-        190805,
-        190806,
-        190807,
-        190809,
-        190814,
-        190816,
-        190822,
-        190834,
-        190835,
-        190842,
-        190852,
-        190853,
-        190854,
-        190855,
-        190937,
-        190947,
-        192069,
-        192078,
-        192079,
-        192084,
-        192087,
-        192093,
-        192100,
-        192121,
-        192263,
-        192264,
-        192270,
-        192274,
-        192278,
-        192286,
-        192287,
-        192290,
-        192293,
-        192296,
-        192298,
-        192325,
-        192326,
-        192327,
-        192328,
-        192335,
-        192341,
-        192342,
-        192343,
-        192344,
-        192348,
-        192357,
-        192367,
-        192375,
-        192377,
-        192378,
-        192380,
-        192381,
-        192383,
-        192385,
-        192386,
-        192387,
-        192395,
-        192399,
-        192400,
-        192401,
-        192402,
-        192404,
-        192405,
-        192413,
-        192414,
-        192416,
-        192418,
-        192420,
-        192433,
-        192434,
-        192435,
-        192444,
-        192445,
-        192446,
-        192448,
-        192457,
-        192472,
-        192475,
-        192476,
-        192480,
-        192482,
-        192487,
-        192489,
-        192492,
-        192502,
-        192508,
-        192509,
-        192510,
-        192511,
-        192513,
-        192515,
-        192516,
-        192529,
-        192552,
-        192554,
-        192565,
-        192574,
-        192578,
-        192579,
-        192708,
-        192710,
-        192713,
-        192718,
-        192721,
-        192738,
-        192739,
-        192741,
-        192760,
-        192761,
-        193029,
-        193036,
-        193038,
-        193041,
-        193067,
-        193076,
-        193077,
-        193102,
-        193115,
-        193121,
-        193122,
-        193124,
-        193144,
-        193192,
-        193197,
-        193198,
-        193199,
-        193202,
-        193206,
-        193289,
-        193300,
-        193302,
-        193303,
-        193306,
-        193316,
-        193318,
-        193319,
-        193396,
-        193398,
-        193399,
-        193416,
-        193417,
-        193418,
-        193419,
-        193427,
-        193428,
-        193437,
-        193442,
-        193444,
-        193448,
-        193449,
-        193451,
-        193456,
-        193459,
-        193470,
-        193471,
-        193473,
-        193480,
-        193492,
-        193509,
-        193513,
-        193514,
-        193515,
-        193518,
-        193519,
-        193527,
-        193533,
-        193534,
-        193557,
-        193563,
-        193570,
-        193573,
-        193574,
-        193582,
-        193583,
-        193592,
-        193594,
-        193595,
-        193596,
-        193601,
-        193669,
-        193672,
-        193677,
-        193679,
-        193687,
-        193688,
-        193692,
-        193697,
-        193698,
-        193712,
-        193724,
-        193725,
-        193728,
-        193729,
-        193733,
-        193737,
-        193752,
-        193759,
-        193764,
-        193769,
-        193771,
-        193781,
-        193790,
-        193795,
-        193863,
-        193864,
-        193871,
-        193874,
-        193875,
-        193888,
-        193892,
-        193901,
-        193902,
-        193906,
-        193908,
-        193932,
-        193937,
-        193957,
-        193975,
-        193982,
-        193983,
-        193984
-      ],
-      "status": "ok",
-      "support_uvi_median": 1.047059680853086,
-      "support_uvi_range": [
-        0.7367881502893424,
-        1.2506202035685796
-      ],
-      "uvi": 1.1267944729193846,
-      "valid_cells": 241,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "p90_of_native_cell_daily_maxima",
-      "category": "low",
-      "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 3000.0,
-        "bbox": [
-          7.0,
-          45.9,
-          8.4,
-          46.4
-        ],
-        "boundary_source": "Box aus dem icon-uv-Kartenbeispiel",
-        "id": "walliser_alpen_3000",
-        "kind": "region_altitude",
-        "label": "Walliser Alpen"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T11:15:00.000000000Z",
-        "2026-12-27T12:00:00.000000000Z"
-      ],
-      "quality_flag": 69,
-      "reasons": [],
-      "selected_cells": 158,
-      "source_cells": [
-        186822,
-        186823,
-        192110,
-        192111,
-        192282,
-        192283,
-        192307,
-        192324,
-        192331,
-        192337,
-        192362,
-        192363,
-        192364,
-        192369,
-        192371,
-        192421,
-        192424,
-        192426,
-        192431,
-        192437,
-        192438,
-        192451,
-        192469,
-        192470,
-        192571,
-        192661,
-        192670,
-        192673,
-        193033,
-        193049,
-        193050,
-        193053,
-        193055,
-        193061,
-        193069,
-        193070,
-        193075,
-        193080,
-        193081,
-        193085,
-        193094,
-        193097,
-        193099,
-        193100,
-        193106,
-        193107,
-        193128,
-        193132,
-        193134,
-        193135,
-        193137,
-        193139,
-        193143,
-        193154,
-        193164,
-        193165,
-        193169,
-        193180,
-        193181,
-        193184,
-        193185,
-        193186,
-        193187,
-        193188,
-        193189,
-        193190,
-        193195,
-        193209,
-        193214,
-        193216,
-        193223,
-        193225,
-        193226,
-        193229,
-        193233,
-        193236,
-        193238,
-        193241,
-        193242,
-        193243,
-        193245,
-        193246,
-        193247,
-        193251,
-        193252,
-        193254,
-        193255,
-        193259,
-        193264,
-        193265,
-        193266,
-        193267,
-        193274,
-        193275,
-        193604,
-        193605,
-        193606,
-        193611,
-        193616,
-        193618,
-        193619,
-        193620,
-        193623,
-        193636,
-        193637,
-        193638,
-        193639,
-        193640,
-        193641,
-        193645,
-        193646,
-        193647,
-        193648,
-        193649,
-        193650,
-        193651,
-        193656,
-        193657,
-        193658,
-        193660,
-        193661,
-        193662,
-        193664,
-        193665,
-        193676,
-        193681,
-        193682,
-        193683,
-        193701,
-        193707,
-        193711,
-        193717,
-        193718,
-        193719,
-        193720,
-        193721,
-        193727,
-        193801,
-        193815,
-        193818,
-        193821,
-        193824,
-        193825,
-        193826,
-        193843,
-        193860,
-        193911,
-        193912,
-        193914,
-        193916,
-        193918,
-        193919,
-        193925,
-        193927,
-        193977,
-        193985,
-        193986,
-        193987
-      ],
-      "status": "ok",
-      "support_uvi_median": 1.105074354191966,
-      "support_uvi_range": [
-        0.8136678063906042,
-        1.3794928909040927
-      ],
-      "uvi": 1.222883925764514,
-      "valid_cells": 158,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "adjusted_point_daily_maximum",
-      "category": "low",
-      "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 721.0,
-        "id": "brig",
-        "kind": "point",
-        "label": "Brig",
-        "latitude": 46.317009,
-        "longitude": 7.994198,
-        "treatment": "adjusted"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T11:15:00.000000000Z",
-        "2026-12-27T11:15:00.000000000Z"
-      ],
-      "peak_window_start_utc": "2026-12-27T11:15:00.000000000Z",
-      "quality_flag": 84,
-      "reasons": [],
-      "selected_cells": 1,
-      "source_cells": [
-        192462
-      ],
-      "source_point": {
-        "altitude_difference_m": 141.1144242286682,
-        "altitude_m": 862.1144242286682,
-        "cell": 192462,
-        "latitude": 46.31463623046875,
-        "longitude": 8.007229208946228
-      },
-      "status": "ok",
-      "support_uvi_median": 0.7392769720610642,
-      "support_uvi_range": [
-        0.7392769720610642,
-        0.7392769720610642
-      ],
-      "uvi": 0.7392769720610642,
-      "valid_cells": 1,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "adjusted_point_daily_maximum",
-      "category": "low",
-      "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 484.0,
-        "id": "sion",
-        "kind": "point",
-        "label": "Sion",
-        "latitude": 46.226589,
-        "longitude": 7.353846,
-        "treatment": "adjusted"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T11:15:00.000000000Z",
-        "2026-12-27T11:15:00.000000000Z"
-      ],
-      "peak_window_start_utc": "2026-12-27T11:15:00.000000000Z",
-      "quality_flag": 84,
-      "reasons": [],
-      "selected_cells": 1,
-      "source_cells": [
-        193344
-      ],
-      "source_point": {
-        "altitude_difference_m": 85.23942422866821,
-        "altitude_m": 569.2394242286682,
-        "cell": 193344,
-        "latitude": 46.22332763671875,
-        "longitude": 7.361721396446228
-      },
-      "status": "ok",
-      "support_uvi_median": 0.7460009651973768,
-      "support_uvi_range": [
-        0.7460009651973768,
-        0.7460009651973768
-      ],
-      "uvi": 0.7460009651973768,
-      "valid_cells": 1,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "adjusted_point_daily_maximum",
-      "category": "low",
-      "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 405.0,
-        "id": "zuerich",
-        "kind": "point",
-        "label": "Z\u00fcrich",
-        "latitude": 47.383949,
-        "longitude": 8.530146,
-        "treatment": "adjusted"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T12:00:00.000000000Z",
-        "2026-12-27T12:00:00.000000000Z"
-      ],
-      "peak_window_start_utc": "2026-12-27T12:00:00.000000000Z",
-      "quality_flag": 84,
-      "reasons": [],
-      "selected_cells": 1,
-      "source_cells": [
-        196564
-      ],
-      "source_point": {
-        "altitude_difference_m": 13.989424228668213,
-        "altitude_m": 418.9894242286682,
-        "cell": 196564,
-        "latitude": 47.37860107421875,
-        "longitude": 8.533596396446228
-      },
-      "status": "ok",
-      "support_uvi_median": 0.5644544629708018,
-      "support_uvi_range": [
-        0.5644544629708018,
-        0.5644544629708018
-      ],
-      "uvi": 0.5644544629708018,
-      "valid_cells": 1,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "adjusted_point_daily_maximum",
-      "category": "low",
-      "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 541.0,
-        "id": "bern",
-        "kind": "point",
-        "label": "Bern",
-        "latitude": 46.948997,
-        "longitude": 7.437128,
-        "treatment": "adjusted"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T10:30:00.000000000Z",
-        "2026-12-27T10:30:00.000000000Z"
-      ],
-      "peak_window_start_utc": "2026-12-27T10:30:00.000000000Z",
-      "quality_flag": 84,
-      "reasons": [],
-      "selected_cells": 1,
-      "source_cells": [
-        191651
-      ],
-      "source_point": {
-        "altitude_difference_m": 2.989424228668213,
-        "altitude_m": 543.9894242286682,
-        "cell": 191651,
-        "latitude": 46.95306396484375,
-        "longitude": 7.449612021446228
-      },
-      "status": "ok",
-      "support_uvi_median": 0.6171165646421353,
-      "support_uvi_range": [
-        0.6171165646421353,
-        0.6171165646421353
-      ],
-      "uvi": 0.6171165646421353,
-      "valid_cells": 1,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "adjusted_point_daily_maximum",
-      "category": "low",
-      "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 245.0,
-        "id": "basel",
-        "kind": "point",
-        "label": "Basel",
-        "latitude": 47.557598,
-        "longitude": 7.592385,
-        "treatment": "adjusted"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T12:00:00.000000000Z",
-        "2026-12-27T12:00:00.000000000Z"
-      ],
-      "peak_window_start_utc": "2026-12-27T12:00:00.000000000Z",
-      "quality_flag": 84,
-      "reasons": [],
-      "selected_cells": 1,
-      "source_cells": [
-        150923
-      ],
-      "source_point": {
-        "altitude_difference_m": 27.114424228668213,
-        "altitude_m": 272.1144242286682,
-        "cell": 150923,
-        "latitude": 47.55194091796875,
-        "longitude": 7.601467490196228
-      },
-      "status": "ok",
-      "support_uvi_median": 0.5408721764100735,
-      "support_uvi_range": [
-        0.5408721764100735,
-        0.5408721764100735
-      ],
-      "uvi": 0.5408721764100735,
-      "valid_cells": 1,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "adjusted_point_daily_maximum",
-      "category": "low",
-      "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 376.0,
-        "id": "genf",
-        "kind": "point",
-        "label": "Genf",
-        "latitude": 46.205872,
-        "longitude": 6.142105,
-        "treatment": "adjusted"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T11:20:00.000000000Z",
-        "2026-12-27T11:20:00.000000000Z"
-      ],
-      "peak_window_start_utc": "2026-12-27T11:20:00.000000000Z",
-      "quality_flag": 84,
-      "reasons": [],
-      "selected_cells": 1,
-      "source_cells": [
-        182817
-      ],
-      "source_point": {
-        "altitude_difference_m": 33.86442422866821,
-        "altitude_m": 409.8644242286682,
-        "cell": 182817,
-        "latitude": 46.21282958984375,
-        "longitude": 6.132229208946228
-      },
-      "status": "ok",
-      "support_uvi_median": 0.7562038459333283,
-      "support_uvi_range": [
-        0.7562038459333283,
-        0.7562038459333283
-      ],
-      "uvi": 0.7562038459333283,
-      "valid_cells": 1,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "adjusted_point_daily_maximum",
-      "category": "low",
-      "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 277.0,
-        "id": "lugano",
-        "kind": "point",
-        "label": "Lugano",
-        "latitude": 46.00806,
-        "longitude": 8.952294,
-        "treatment": "adjusted"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T11:10:00.000000000Z",
-        "2026-12-27T11:10:00.000000000Z"
-      ],
-      "peak_window_start_utc": "2026-12-27T11:10:00.000000000Z",
-      "quality_flag": 84,
-      "reasons": [],
-      "selected_cells": 1,
-      "source_cells": [
-        189725
-      ],
-      "source_point": {
-        "altitude_difference_m": 56.98942422866821,
-        "altitude_m": 333.9894242286682,
-        "cell": 189725,
-        "latitude": 46.01165771484375,
-        "longitude": 8.954494833946228
-      },
-      "status": "ok",
-      "support_uvi_median": 0.7223596352755707,
-      "support_uvi_range": [
-        0.7223596352755707,
-        0.7223596352755707
-      ],
-      "uvi": 0.7223596352755707,
-      "valid_cells": 1,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "adjusted_point_daily_maximum",
-      "category": "low",
-      "day": 0,
-      "display_uvi": 1,
-      "location": {
-        "altitude_m": 1557.0,
-        "id": "davos",
-        "kind": "point",
-        "label": "Davos",
-        "latitude": 46.792931,
-        "longitude": 9.820781,
-        "treatment": "adjusted"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-27T12:00:00.000000000Z",
-        "2026-12-27T12:00:00.000000000Z"
-      ],
-      "peak_window_start_utc": "2026-12-27T12:00:00.000000000Z",
-      "quality_flag": 84,
-      "reasons": [],
-      "selected_cells": 1,
-      "source_cells": [
-        143496
-      ],
-      "source_point": {
-        "altitude_difference_m": 160.4894242286682,
-        "altitude_m": 1717.4894242286682,
-        "cell": 143496,
-        "latitude": 46.79290771484375,
-        "longitude": 9.830471396446228
-      },
-      "status": "ok",
-      "support_uvi_median": 0.746751226173881,
-      "support_uvi_range": [
-        0.746751226173881,
-        0.746751226173881
-      ],
-      "uvi": 0.746751226173881,
-      "valid_cells": 1,
-      "valid_date": "2026-12-27"
-    },
-    {
-      "aggregation": "adjusted_point_daily_maximum",
-      "category": "low",
-      "day": 1,
       "display_uvi": 2,
       "location": {
         "altitude_m": 1925.0,
@@ -933,19 +38,19 @@
         "longitude": 8.010158896446228
       },
       "status": "ok",
-      "support_uvi_median": 1.678753192652107,
+      "support_uvi_median": 1.5326645929668599,
       "support_uvi_range": [
-        1.678753192652107,
-        1.678753192652107
+        1.5326645929668599,
+        1.5326645929668599
       ],
-      "uvi": 1.678753192652107,
+      "uvi": 1.5326645929668599,
       "valid_cells": 1,
       "valid_date": "2026-12-28"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 1,
+      "day": 0,
       "display_uvi": 2,
       "location": {
         "altitude_m": 2333.0,
@@ -956,55 +61,55 @@
         "latitude": 46.396046,
         "longitude": 8.048356,
         "treatment": "adjusted"
-      },
-      "peak_window_start_range_utc": [
-        "2026-12-28T11:15:00.000000000Z",
-        "2026-12-28T11:15:00.000000000Z"
-      ],
-      "peak_window_start_utc": "2026-12-28T11:15:00.000000000Z",
-      "quality_flag": 84,
-      "reasons": [],
-      "selected_cells": 1,
-      "source_cells": [
-        192554
-      ],
-      "source_point": {
-        "altitude_difference_m": -310.1355757713318,
-        "altitude_m": 2022.8644242286682,
-        "cell": 192554,
-        "latitude": 46.39154052734375,
-        "longitude": 8.047756552696228
-      },
-      "status": "ok",
-      "support_uvi_median": 1.6880414358612539,
-      "support_uvi_range": [
-        1.6880414358612539,
-        1.6880414358612539
-      ],
-      "uvi": 1.6880414358612539,
-      "valid_cells": 1,
-      "valid_date": "2026-12-28"
-    },
-    {
-      "aggregation": "p90_of_native_cell_daily_maxima",
-      "category": "low",
-      "day": 1,
-      "display_uvi": 2,
-      "location": {
-        "altitude_m": 2000.0,
-        "bbox": [
-          7.0,
-          45.9,
-          8.4,
-          46.4
-        ],
-        "boundary_source": "Box aus dem icon-uv-Kartenbeispiel",
-        "id": "walliser_alpen_2000",
-        "kind": "region_altitude",
-        "label": "Walliser Alpen"
       },
       "peak_window_start_range_utc": [
         "2026-12-28T10:30:00.000000000Z",
+        "2026-12-28T10:30:00.000000000Z"
+      ],
+      "peak_window_start_utc": "2026-12-28T10:30:00.000000000Z",
+      "quality_flag": 84,
+      "reasons": [],
+      "selected_cells": 1,
+      "source_cells": [
+        192554
+      ],
+      "source_point": {
+        "altitude_difference_m": -310.1355757713318,
+        "altitude_m": 2022.8644242286682,
+        "cell": 192554,
+        "latitude": 46.39154052734375,
+        "longitude": 8.047756552696228
+      },
+      "status": "ok",
+      "support_uvi_median": 1.5383844235731814,
+      "support_uvi_range": [
+        1.5383844235731814,
+        1.5383844235731814
+      ],
+      "uvi": 1.5383844235731814,
+      "valid_cells": 1,
+      "valid_date": "2026-12-28"
+    },
+    {
+      "aggregation": "p90_of_native_cell_daily_maxima",
+      "category": "low",
+      "day": 0,
+      "display_uvi": 2,
+      "location": {
+        "altitude_m": 2000.0,
+        "bbox": [
+          7.0,
+          45.9,
+          8.4,
+          46.4
+        ],
+        "boundary_source": "Box aus dem icon-uv-Kartenbeispiel",
+        "id": "walliser_alpen_2000",
+        "kind": "region_altitude",
+        "label": "Walliser Alpen"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-28T09:30:00.000000000Z",
         "2026-12-28T12:00:00.000000000Z"
       ],
       "quality_flag": 69,
@@ -1254,19 +359,19 @@
         193984
       ],
       "status": "ok",
-      "support_uvi_median": 1.6557182831868638,
+      "support_uvi_median": 1.4632465680268198,
       "support_uvi_range": [
-        1.0774135527343625,
-        1.911250339863689
+        0.540624592207502,
+        1.799082155246225
       ],
-      "uvi": 1.7885488272098822,
+      "uvi": 1.6434969881134214,
       "valid_cells": 241,
       "valid_date": "2026-12-28"
     },
     {
       "aggregation": "p90_of_native_cell_daily_maxima",
       "category": "low",
-      "day": 1,
+      "day": 0,
       "display_uvi": 2,
       "location": {
         "altitude_m": 3000.0,
@@ -1283,7 +388,7 @@
       },
       "peak_window_start_range_utc": [
         "2026-12-28T11:15:00.000000000Z",
-        "2026-12-28T11:55:00.000000000Z"
+        "2026-12-28T12:00:00.000000000Z"
       ],
       "quality_flag": 69,
       "reasons": [],
@@ -1449,19 +554,19 @@
         193987
       ],
       "status": "ok",
-      "support_uvi_median": 1.8835607390149716,
+      "support_uvi_median": 1.7895758057652187,
       "support_uvi_range": [
-        1.5384144366496963,
-        2.130182514067747
+        1.2880952269339019,
+        2.1905361460369757
       ],
-      "uvi": 1.9539802613714972,
+      "uvi": 1.9225112278109322,
       "valid_cells": 158,
       "valid_date": "2026-12-28"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 1,
+      "day": 0,
       "display_uvi": 1,
       "location": {
         "altitude_m": 721.0,
@@ -1491,19 +596,19 @@
         "longitude": 8.007229208946228
       },
       "status": "ok",
-      "support_uvi_median": 1.2082493615255954,
+      "support_uvi_median": 1.1907352537986657,
       "support_uvi_range": [
-        1.2082493615255954,
-        1.2082493615255954
+        1.1907352537986657,
+        1.1907352537986657
       ],
-      "uvi": 1.2082493615255954,
+      "uvi": 1.1907352537986657,
       "valid_cells": 1,
       "valid_date": "2026-12-28"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 1,
+      "day": 0,
       "display_uvi": 1,
       "location": {
         "altitude_m": 484.0,
@@ -1533,19 +638,19 @@
         "longitude": 7.361721396446228
       },
       "status": "ok",
-      "support_uvi_median": 1.181615874405106,
+      "support_uvi_median": 1.1218809881753018,
       "support_uvi_range": [
-        1.181615874405106,
-        1.181615874405106
+        1.1218809881753018,
+        1.1218809881753018
       ],
-      "uvi": 1.181615874405106,
+      "uvi": 1.1218809881753018,
       "valid_cells": 1,
       "valid_date": "2026-12-28"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 1,
+      "day": 0,
       "display_uvi": 0,
       "location": {
         "altitude_m": 405.0,
@@ -1575,19 +680,19 @@
         "longitude": 8.533596396446228
       },
       "status": "ok",
-      "support_uvi_median": 0.37213816485278794,
+      "support_uvi_median": 0.33971366973808026,
       "support_uvi_range": [
-        0.37213816485278794,
-        0.37213816485278794
+        0.33971366973808026,
+        0.33971366973808026
       ],
-      "uvi": 0.37213816485278794,
+      "uvi": 0.33971366973808026,
       "valid_cells": 1,
       "valid_date": "2026-12-28"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 1,
+      "day": 0,
       "display_uvi": 0,
       "location": {
         "altitude_m": 541.0,
@@ -1599,10 +704,10 @@
         "treatment": "adjusted"
       },
       "peak_window_start_range_utc": [
-        "2026-12-28T11:15:00.000000000Z",
-        "2026-12-28T11:15:00.000000000Z"
+        "2026-12-28T12:00:00.000000000Z",
+        "2026-12-28T12:00:00.000000000Z"
       ],
-      "peak_window_start_utc": "2026-12-28T11:15:00.000000000Z",
+      "peak_window_start_utc": "2026-12-28T12:00:00.000000000Z",
       "quality_flag": 84,
       "reasons": [],
       "selected_cells": 1,
@@ -1617,19 +722,19 @@
         "longitude": 7.449612021446228
       },
       "status": "ok",
-      "support_uvi_median": 0.37922093999589435,
+      "support_uvi_median": 0.3550054950276323,
       "support_uvi_range": [
-        0.37922093999589435,
-        0.37922093999589435
+        0.3550054950276323,
+        0.3550054950276323
       ],
-      "uvi": 0.37922093999589435,
+      "uvi": 0.3550054950276323,
       "valid_cells": 1,
       "valid_date": "2026-12-28"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 1,
+      "day": 0,
       "display_uvi": 0,
       "location": {
         "altitude_m": 245.0,
@@ -1641,10 +746,10 @@
         "treatment": "adjusted"
       },
       "peak_window_start_range_utc": [
-        "2026-12-28T11:15:00.000000000Z",
-        "2026-12-28T11:15:00.000000000Z"
+        "2026-12-28T10:30:00.000000000Z",
+        "2026-12-28T10:30:00.000000000Z"
       ],
-      "peak_window_start_utc": "2026-12-28T11:15:00.000000000Z",
+      "peak_window_start_utc": "2026-12-28T10:30:00.000000000Z",
       "quality_flag": 84,
       "reasons": [],
       "selected_cells": 1,
@@ -1659,19 +764,19 @@
         "longitude": 7.601467490196228
       },
       "status": "ok",
-      "support_uvi_median": 0.4172951658688293,
+      "support_uvi_median": 0.3166220774096262,
       "support_uvi_range": [
-        0.4172951658688293,
-        0.4172951658688293
+        0.3166220774096262,
+        0.3166220774096262
       ],
-      "uvi": 0.4172951658688293,
+      "uvi": 0.3166220774096262,
       "valid_cells": 1,
       "valid_date": "2026-12-28"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 1,
+      "day": 0,
       "display_uvi": 0,
       "location": {
         "altitude_m": 376.0,
@@ -1701,19 +806,19 @@
         "longitude": 6.132229208946228
       },
       "status": "ok",
-      "support_uvi_median": 0.4530677848176003,
+      "support_uvi_median": 0.3862924024406778,
       "support_uvi_range": [
-        0.4530677848176003,
-        0.4530677848176003
+        0.3862924024406778,
+        0.3862924024406778
       ],
-      "uvi": 0.4530677848176003,
+      "uvi": 0.3862924024406778,
       "valid_cells": 1,
       "valid_date": "2026-12-28"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 1,
+      "day": 0,
       "display_uvi": 1,
       "location": {
         "altitude_m": 277.0,
@@ -1743,19 +848,19 @@
         "longitude": 8.954494833946228
       },
       "status": "ok",
-      "support_uvi_median": 1.1412759241511299,
+      "support_uvi_median": 1.1280100564132145,
       "support_uvi_range": [
-        1.1412759241511299,
-        1.1412759241511299
+        1.1280100564132145,
+        1.1280100564132145
       ],
-      "uvi": 1.1412759241511299,
+      "uvi": 1.1280100564132145,
       "valid_cells": 1,
       "valid_date": "2026-12-28"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 1,
+      "day": 0,
       "display_uvi": 1,
       "location": {
         "altitude_m": 1557.0,
@@ -1785,19 +890,19 @@
         "longitude": 9.830471396446228
       },
       "status": "ok",
-      "support_uvi_median": 0.9689395579679027,
+      "support_uvi_median": 0.8279688033830374,
       "support_uvi_range": [
-        0.9689395579679027,
-        0.9689395579679027
+        0.8279688033830374,
+        0.8279688033830374
       ],
-      "uvi": 0.9689395579679027,
+      "uvi": 0.8279688033830374,
       "valid_cells": 1,
       "valid_date": "2026-12-28"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 2,
+      "day": 1,
       "display_uvi": 2,
       "location": {
         "altitude_m": 1925.0,
@@ -1810,10 +915,10 @@
         "treatment": "adjusted"
       },
       "peak_window_start_range_utc": [
-        "2026-12-29T11:15:00.000000000Z",
-        "2026-12-29T11:15:00.000000000Z"
+        "2026-12-29T10:45:00.000000000Z",
+        "2026-12-29T10:45:00.000000000Z"
       ],
-      "peak_window_start_utc": "2026-12-29T11:15:00.000000000Z",
+      "peak_window_start_utc": "2026-12-29T10:45:00.000000000Z",
       "quality_flag": 84,
       "reasons": [],
       "selected_cells": 1,
@@ -1828,20 +933,20 @@
         "longitude": 8.010158896446228
       },
       "status": "ok",
-      "support_uvi_median": 1.5846887975393813,
+      "support_uvi_median": 1.5187465849999662,
       "support_uvi_range": [
-        1.5846887975393813,
-        1.5846887975393813
+        1.5187465849999662,
+        1.5187465849999662
       ],
-      "uvi": 1.5846887975393813,
+      "uvi": 1.5187465849999662,
       "valid_cells": 1,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 2,
-      "display_uvi": 2,
+      "day": 1,
+      "display_uvi": 1,
       "location": {
         "altitude_m": 2333.0,
         "coordinate_source": "Bergstation Moosfluhbahn",
@@ -1853,10 +958,10 @@
         "treatment": "adjusted"
       },
       "peak_window_start_range_utc": [
-        "2026-12-29T10:30:00.000000000Z",
-        "2026-12-29T10:30:00.000000000Z"
+        "2026-12-29T10:35:00.000000000Z",
+        "2026-12-29T10:35:00.000000000Z"
       ],
-      "peak_window_start_utc": "2026-12-29T10:30:00.000000000Z",
+      "peak_window_start_utc": "2026-12-29T10:35:00.000000000Z",
       "quality_flag": 84,
       "reasons": [],
       "selected_cells": 1,
@@ -1871,19 +976,19 @@
         "longitude": 8.047756552696228
       },
       "status": "ok",
-      "support_uvi_median": 1.516792070497749,
+      "support_uvi_median": 1.4961223015419025,
       "support_uvi_range": [
-        1.516792070497749,
-        1.516792070497749
+        1.4961223015419025,
+        1.4961223015419025
       ],
-      "uvi": 1.516792070497749,
+      "uvi": 1.4961223015419025,
       "valid_cells": 1,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "p90_of_native_cell_daily_maxima",
       "category": "low",
-      "day": 2,
+      "day": 1,
       "display_uvi": 2,
       "location": {
         "altitude_m": 2000.0,
@@ -1900,7 +1005,7 @@
       },
       "peak_window_start_range_utc": [
         "2026-12-29T10:30:00.000000000Z",
-        "2026-12-29T11:20:00.000000000Z"
+        "2026-12-29T12:00:00.000000000Z"
       ],
       "quality_flag": 69,
       "reasons": [],
@@ -2149,19 +1254,19 @@
         193984
       ],
       "status": "ok",
-      "support_uvi_median": 1.7030671062220708,
+      "support_uvi_median": 1.6862787034361875,
       "support_uvi_range": [
-        1.317279065297203,
-        1.831296720931963
+        1.2020634277406375,
+        1.9127243742718665
       ],
-      "uvi": 1.768839160274801,
+      "uvi": 1.7617557507429484,
       "valid_cells": 241,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "p90_of_native_cell_daily_maxima",
       "category": "low",
-      "day": 2,
+      "day": 1,
       "display_uvi": 2,
       "location": {
         "altitude_m": 3000.0,
@@ -2344,19 +1449,19 @@
         193987
       ],
       "status": "ok",
-      "support_uvi_median": 1.8818976139590053,
+      "support_uvi_median": 1.8795017065851503,
       "support_uvi_range": [
-        1.7600610465515307,
-        1.9606674164193685
+        1.753836088480177,
+        1.9576102978175938
       ],
-      "uvi": 1.924063760736185,
+      "uvi": 1.9199543806446036,
       "valid_cells": 158,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 2,
+      "day": 1,
       "display_uvi": 1,
       "location": {
         "altitude_m": 721.0,
@@ -2386,19 +1491,19 @@
         "longitude": 8.007229208946228
       },
       "status": "ok",
-      "support_uvi_median": 1.1468776720446492,
+      "support_uvi_median": 1.124093892705629,
       "support_uvi_range": [
-        1.1468776720446492,
-        1.1468776720446492
+        1.124093892705629,
+        1.124093892705629
       ],
-      "uvi": 1.1468776720446492,
+      "uvi": 1.124093892705629,
       "valid_cells": 1,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 2,
+      "day": 1,
       "display_uvi": 1,
       "location": {
         "altitude_m": 484.0,
@@ -2428,19 +1533,19 @@
         "longitude": 7.361721396446228
       },
       "status": "ok",
-      "support_uvi_median": 1.1305644301805764,
+      "support_uvi_median": 1.12225628578746,
       "support_uvi_range": [
-        1.1305644301805764,
-        1.1305644301805764
+        1.12225628578746,
+        1.12225628578746
       ],
-      "uvi": 1.1305644301805764,
+      "uvi": 1.12225628578746,
       "valid_cells": 1,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 2,
+      "day": 1,
       "display_uvi": 1,
       "location": {
         "altitude_m": 405.0,
@@ -2470,19 +1575,19 @@
         "longitude": 8.533596396446228
       },
       "status": "ok",
-      "support_uvi_median": 0.9092777846630448,
+      "support_uvi_median": 0.9580603241435156,
       "support_uvi_range": [
-        0.9092777846630448,
-        0.9092777846630448
+        0.9580603241435156,
+        0.9580603241435156
       ],
-      "uvi": 0.9092777846630448,
+      "uvi": 0.9580603241435156,
       "valid_cells": 1,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 2,
+      "day": 1,
       "display_uvi": 1,
       "location": {
         "altitude_m": 541.0,
@@ -2512,19 +1617,19 @@
         "longitude": 7.449612021446228
       },
       "status": "ok",
-      "support_uvi_median": 1.0486603354334858,
+      "support_uvi_median": 0.9810820354946319,
       "support_uvi_range": [
-        1.0486603354334858,
-        1.0486603354334858
+        0.9810820354946319,
+        0.9810820354946319
       ],
-      "uvi": 1.0486603354334858,
+      "uvi": 0.9810820354946319,
       "valid_cells": 1,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 2,
+      "day": 1,
       "display_uvi": 1,
       "location": {
         "altitude_m": 245.0,
@@ -2554,19 +1659,19 @@
         "longitude": 7.601467490196228
       },
       "status": "ok",
-      "support_uvi_median": 0.6253510591245081,
+      "support_uvi_median": 0.59896997158959,
       "support_uvi_range": [
-        0.6253510591245081,
-        0.6253510591245081
+        0.59896997158959,
+        0.59896997158959
       ],
-      "uvi": 0.6253510591245081,
+      "uvi": 0.59896997158959,
       "valid_cells": 1,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 2,
+      "day": 1,
       "display_uvi": 1,
       "location": {
         "altitude_m": 376.0,
@@ -2596,19 +1701,19 @@
         "longitude": 6.132229208946228
       },
       "status": "ok",
-      "support_uvi_median": 1.088723223000386,
+      "support_uvi_median": 1.080015891767952,
       "support_uvi_range": [
-        1.088723223000386,
-        1.088723223000386
+        1.080015891767952,
+        1.080015891767952
       ],
-      "uvi": 1.088723223000386,
+      "uvi": 1.080015891767952,
       "valid_cells": 1,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 2,
+      "day": 1,
       "display_uvi": 1,
       "location": {
         "altitude_m": 277.0,
@@ -2638,20 +1743,20 @@
         "longitude": 8.954494833946228
       },
       "status": "ok",
-      "support_uvi_median": 1.101402146963613,
+      "support_uvi_median": 1.1017700797005576,
       "support_uvi_range": [
-        1.101402146963613,
-        1.101402146963613
+        1.1017700797005576,
+        1.1017700797005576
       ],
-      "uvi": 1.101402146963613,
+      "uvi": 1.1017700797005576,
       "valid_cells": 1,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 2,
-      "display_uvi": 2,
+      "day": 1,
+      "display_uvi": 1,
       "location": {
         "altitude_m": 1557.0,
         "id": "davos",
@@ -2662,10 +1767,10 @@
         "treatment": "adjusted"
       },
       "peak_window_start_range_utc": [
-        "2026-12-29T10:45:00.000000000Z",
-        "2026-12-29T10:45:00.000000000Z"
+        "2026-12-29T11:05:00.000000000Z",
+        "2026-12-29T11:05:00.000000000Z"
       ],
-      "peak_window_start_utc": "2026-12-29T10:45:00.000000000Z",
+      "peak_window_start_utc": "2026-12-29T11:05:00.000000000Z",
       "quality_flag": 84,
       "reasons": [],
       "selected_cells": 1,
@@ -2680,19 +1785,19 @@
         "longitude": 9.830471396446228
       },
       "status": "ok",
-      "support_uvi_median": 1.5214248214196051,
+      "support_uvi_median": 1.4986191204234263,
       "support_uvi_range": [
-        1.5214248214196051,
-        1.5214248214196051
+        1.4986191204234263,
+        1.4986191204234263
       ],
-      "uvi": 1.5214248214196051,
+      "uvi": 1.4986191204234263,
       "valid_cells": 1,
       "valid_date": "2026-12-29"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 3,
+      "day": 2,
       "display_uvi": 1,
       "location": {
         "altitude_m": 1925.0,
@@ -2723,19 +1828,19 @@
         "longitude": 8.010158896446228
       },
       "status": "ok",
-      "support_uvi_median": 1.4020839503929114,
+      "support_uvi_median": 1.46424545766593,
       "support_uvi_range": [
-        1.4020839503929114,
-        1.4020839503929114
+        1.46424545766593,
+        1.46424545766593
       ],
-      "uvi": 1.4020839503929114,
+      "uvi": 1.46424545766593,
       "valid_cells": 1,
       "valid_date": "2026-12-30"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 3,
+      "day": 2,
       "display_uvi": 1,
       "location": {
         "altitude_m": 2333.0,
@@ -2752,7 +1857,7 @@
         "2026-12-30T11:15:00.000000000Z"
       ],
       "peak_window_start_utc": "2026-12-30T11:15:00.000000000Z",
-      "quality_flag": 85,
+      "quality_flag": 84,
       "reasons": [],
       "selected_cells": 1,
       "source_cells": [
@@ -2766,20 +1871,20 @@
         "longitude": 8.047756552696228
       },
       "status": "ok",
-      "support_uvi_median": 1.4606203068901997,
+      "support_uvi_median": 1.4600310645859265,
       "support_uvi_range": [
-        1.4606203068901997,
-        1.4606203068901997
+        1.4600310645859265,
+        1.4600310645859265
       ],
-      "uvi": 1.4606203068901997,
+      "uvi": 1.4600310645859265,
       "valid_cells": 1,
       "valid_date": "2026-12-30"
     },
     {
       "aggregation": "p90_of_native_cell_daily_maxima",
       "category": "low",
-      "day": 3,
-      "display_uvi": 1,
+      "day": 2,
+      "display_uvi": 2,
       "location": {
         "altitude_m": 2000.0,
         "bbox": [
@@ -2795,7 +1900,7 @@
       },
       "peak_window_start_range_utc": [
         "2026-12-30T10:30:00.000000000Z",
-        "2026-12-30T11:45:00.000000000Z"
+        "2026-12-30T11:20:00.000000000Z"
       ],
       "quality_flag": 69,
       "reasons": [],
@@ -3044,19 +2149,19 @@
         193984
       ],
       "status": "ok",
-      "support_uvi_median": 1.383986277246082,
+      "support_uvi_median": 1.4449551762189083,
       "support_uvi_range": [
-        0.9578788334971312,
-        1.660640016739223
+        0.9481483092094316,
+        1.6458576150904873
       ],
-      "uvi": 1.4660187236896363,
+      "uvi": 1.5018365324278733,
       "valid_cells": 241,
       "valid_date": "2026-12-30"
     },
     {
       "aggregation": "p90_of_native_cell_daily_maxima",
       "category": "low",
-      "day": 3,
+      "day": 2,
       "display_uvi": 2,
       "location": {
         "altitude_m": 3000.0,
@@ -3072,8 +2177,8 @@
         "label": "Walliser Alpen"
       },
       "peak_window_start_range_utc": [
-        "2026-12-30T10:45:00.000000000Z",
-        "2026-12-30T11:45:00.000000000Z"
+        "2026-12-30T11:15:00.000000000Z",
+        "2026-12-30T11:20:00.000000000Z"
       ],
       "quality_flag": 69,
       "reasons": [],
@@ -3239,19 +2344,19 @@
         193987
       ],
       "status": "ok",
-      "support_uvi_median": 1.5027356844769755,
+      "support_uvi_median": 1.5237752774798572,
       "support_uvi_range": [
-        1.3715363067435102,
-        1.7249690136192282
+        1.3712681496028984,
+        1.6775565550167293
       ],
-      "uvi": 1.6139852682951161,
+      "uvi": 1.5817349553460416,
       "valid_cells": 158,
       "valid_date": "2026-12-30"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 3,
+      "day": 2,
       "display_uvi": 1,
       "location": {
         "altitude_m": 721.0,
@@ -3281,19 +2386,19 @@
         "longitude": 8.007229208946228
       },
       "status": "ok",
-      "support_uvi_median": 0.9519437564118931,
+      "support_uvi_median": 0.9834835461956436,
       "support_uvi_range": [
-        0.9519437564118931,
-        0.9519437564118931
+        0.9834835461956436,
+        0.9834835461956436
       ],
-      "uvi": 0.9519437564118931,
+      "uvi": 0.9834835461956436,
       "valid_cells": 1,
       "valid_date": "2026-12-30"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 3,
+      "day": 2,
       "display_uvi": 1,
       "location": {
         "altitude_m": 484.0,
@@ -3323,19 +2428,19 @@
         "longitude": 7.361721396446228
       },
       "status": "ok",
-      "support_uvi_median": 0.9821057782923285,
+      "support_uvi_median": 1.009431826496492,
       "support_uvi_range": [
-        0.9821057782923285,
-        0.9821057782923285
+        1.009431826496492,
+        1.009431826496492
       ],
-      "uvi": 0.9821057782923285,
+      "uvi": 1.009431826496492,
       "valid_cells": 1,
       "valid_date": "2026-12-30"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 3,
+      "day": 2,
       "display_uvi": 1,
       "location": {
         "altitude_m": 405.0,
@@ -3347,11 +2452,11 @@
         "treatment": "adjusted"
       },
       "peak_window_start_range_utc": [
-        "2026-12-30T11:15:00.000000000Z",
-        "2026-12-30T11:15:00.000000000Z"
+        "2026-12-30T10:45:00.000000000Z",
+        "2026-12-30T10:45:00.000000000Z"
       ],
-      "peak_window_start_utc": "2026-12-30T11:15:00.000000000Z",
-      "quality_flag": 84,
+      "peak_window_start_utc": "2026-12-30T10:45:00.000000000Z",
+      "quality_flag": 85,
       "reasons": [],
       "selected_cells": 1,
       "source_cells": [
@@ -3365,19 +2470,19 @@
         "longitude": 8.533596396446228
       },
       "status": "ok",
-      "support_uvi_median": 0.8055230337597333,
+      "support_uvi_median": 0.7689590065233487,
       "support_uvi_range": [
-        0.8055230337597333,
-        0.8055230337597333
+        0.7689590065233487,
+        0.7689590065233487
       ],
-      "uvi": 0.8055230337597333,
+      "uvi": 0.7689590065233487,
       "valid_cells": 1,
       "valid_date": "2026-12-30"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 3,
+      "day": 2,
       "display_uvi": 1,
       "location": {
         "altitude_m": 541.0,
@@ -3389,10 +2494,10 @@
         "treatment": "adjusted"
       },
       "peak_window_start_range_utc": [
-        "2026-12-30T11:45:00.000000000Z",
-        "2026-12-30T11:45:00.000000000Z"
+        "2026-12-30T11:15:00.000000000Z",
+        "2026-12-30T11:15:00.000000000Z"
       ],
-      "peak_window_start_utc": "2026-12-30T11:45:00.000000000Z",
+      "peak_window_start_utc": "2026-12-30T11:15:00.000000000Z",
       "quality_flag": 84,
       "reasons": [],
       "selected_cells": 1,
@@ -3407,19 +2512,19 @@
         "longitude": 7.449612021446228
       },
       "status": "ok",
-      "support_uvi_median": 0.8280807722858762,
+      "support_uvi_median": 0.8180150568375311,
       "support_uvi_range": [
-        0.8280807722858762,
-        0.8280807722858762
+        0.8180150568375311,
+        0.8180150568375311
       ],
-      "uvi": 0.8280807722858762,
+      "uvi": 0.8180150568375311,
       "valid_cells": 1,
       "valid_date": "2026-12-30"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 3,
+      "day": 2,
       "display_uvi": 1,
       "location": {
         "altitude_m": 245.0,
@@ -3449,19 +2554,19 @@
         "longitude": 7.601467490196228
       },
       "status": "ok",
-      "support_uvi_median": 0.7729038132579911,
+      "support_uvi_median": 0.6652048728661863,
       "support_uvi_range": [
-        0.7729038132579911,
-        0.7729038132579911
+        0.6652048728661863,
+        0.6652048728661863
       ],
-      "uvi": 0.7729038132579911,
+      "uvi": 0.6652048728661863,
       "valid_cells": 1,
       "valid_date": "2026-12-30"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 3,
+      "day": 2,
       "display_uvi": 1,
       "location": {
         "altitude_m": 376.0,
@@ -3491,19 +2596,19 @@
         "longitude": 6.132229208946228
       },
       "status": "ok",
-      "support_uvi_median": 0.911584735990903,
+      "support_uvi_median": 0.9339779889477248,
       "support_uvi_range": [
-        0.911584735990903,
-        0.911584735990903
+        0.9339779889477248,
+        0.9339779889477248
       ],
-      "uvi": 0.911584735990903,
+      "uvi": 0.9339779889477248,
       "valid_cells": 1,
       "valid_date": "2026-12-30"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 3,
+      "day": 2,
       "display_uvi": 0,
       "location": {
         "altitude_m": 277.0,
@@ -3533,19 +2638,19 @@
         "longitude": 8.954494833946228
       },
       "status": "ok",
-      "support_uvi_median": 0.3543295210409048,
+      "support_uvi_median": 0.45001698089255376,
       "support_uvi_range": [
-        0.3543295210409048,
-        0.3543295210409048
+        0.45001698089255376,
+        0.45001698089255376
       ],
-      "uvi": 0.3543295210409048,
+      "uvi": 0.45001698089255376,
       "valid_cells": 1,
       "valid_date": "2026-12-30"
     },
     {
       "aggregation": "adjusted_point_daily_maximum",
       "category": "low",
-      "day": 3,
+      "day": 2,
       "display_uvi": 1,
       "location": {
         "altitude_m": 1557.0,
@@ -3575,39 +2680,934 @@
         "longitude": 9.830471396446228
       },
       "status": "ok",
-      "support_uvi_median": 1.2937370058942392,
+      "support_uvi_median": 1.3404008757221462,
       "support_uvi_range": [
-        1.2937370058942392,
-        1.2937370058942392
+        1.3404008757221462,
+        1.3404008757221462
       ],
-      "uvi": 1.2937370058942392,
+      "uvi": 1.3404008757221462,
       "valid_cells": 1,
       "valid_date": "2026-12-30"
+    },
+    {
+      "aggregation": "adjusted_point_daily_maximum",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 1,
+      "location": {
+        "altitude_m": 1925.0,
+        "coordinate_source": "ungef\u00e4hr Riederalp Mitte; bei Bedarf mit map.geo.admin.ch pr\u00e4zisieren",
+        "id": "riederalp",
+        "kind": "point",
+        "label": "Riederalp",
+        "latitude": 46.3815,
+        "longitude": 8.0262,
+        "treatment": "adjusted"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T12:00:00.000000000Z",
+        "2026-12-31T12:00:00.000000000Z"
+      ],
+      "peak_window_start_utc": "2026-12-31T12:00:00.000000000Z",
+      "quality_flag": 85,
+      "reasons": [],
+      "selected_cells": 1,
+      "source_cells": [
+        192565
+      ],
+      "source_point": {
+        "altitude_difference_m": -113.38557577133179,
+        "altitude_m": 1811.6144242286682,
+        "cell": 192565,
+        "latitude": 46.38397216796875,
+        "longitude": 8.010158896446228
+      },
+      "status": "ok",
+      "support_uvi_median": 0.8720679263062986,
+      "support_uvi_range": [
+        0.8720679263062986,
+        0.8720679263062986
+      ],
+      "uvi": 0.8720679263062986,
+      "valid_cells": 1,
+      "valid_date": "2026-12-31"
+    },
+    {
+      "aggregation": "adjusted_point_daily_maximum",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 1,
+      "location": {
+        "altitude_m": 2333.0,
+        "coordinate_source": "Bergstation Moosfluhbahn",
+        "id": "moosfluh",
+        "kind": "point",
+        "label": "Moosfluh",
+        "latitude": 46.396046,
+        "longitude": 8.048356,
+        "treatment": "adjusted"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T10:30:00.000000000Z",
+        "2026-12-31T10:30:00.000000000Z"
+      ],
+      "peak_window_start_utc": "2026-12-31T10:30:00.000000000Z",
+      "quality_flag": 84,
+      "reasons": [],
+      "selected_cells": 1,
+      "source_cells": [
+        192554
+      ],
+      "source_point": {
+        "altitude_difference_m": -310.1355757713318,
+        "altitude_m": 2022.8644242286682,
+        "cell": 192554,
+        "latitude": 46.39154052734375,
+        "longitude": 8.047756552696228
+      },
+      "status": "ok",
+      "support_uvi_median": 0.8966705767046892,
+      "support_uvi_range": [
+        0.8966705767046892,
+        0.8966705767046892
+      ],
+      "uvi": 0.8966705767046892,
+      "valid_cells": 1,
+      "valid_date": "2026-12-31"
+    },
+    {
+      "aggregation": "p90_of_native_cell_daily_maxima",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 1,
+      "location": {
+        "altitude_m": 2000.0,
+        "bbox": [
+          7.0,
+          45.9,
+          8.4,
+          46.4
+        ],
+        "boundary_source": "Box aus dem icon-uv-Kartenbeispiel",
+        "id": "walliser_alpen_2000",
+        "kind": "region_altitude",
+        "label": "Walliser Alpen"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T09:30:00.000000000Z",
+        "2026-12-31T13:00:00.000000000Z"
+      ],
+      "quality_flag": 71,
+      "reasons": [],
+      "selected_cells": 241,
+      "source_cells": [
+        183770,
+        186835,
+        186856,
+        186870,
+        186871,
+        186876,
+        186877,
+        186878,
+        186879,
+        186880,
+        186881,
+        188251,
+        188933,
+        188942,
+        188943,
+        190472,
+        190515,
+        190792,
+        190797,
+        190798,
+        190805,
+        190806,
+        190807,
+        190809,
+        190814,
+        190816,
+        190822,
+        190834,
+        190835,
+        190842,
+        190852,
+        190853,
+        190854,
+        190855,
+        190937,
+        190947,
+        192069,
+        192078,
+        192079,
+        192084,
+        192087,
+        192093,
+        192100,
+        192121,
+        192263,
+        192264,
+        192270,
+        192274,
+        192278,
+        192286,
+        192287,
+        192290,
+        192293,
+        192296,
+        192298,
+        192325,
+        192326,
+        192327,
+        192328,
+        192335,
+        192341,
+        192342,
+        192343,
+        192344,
+        192348,
+        192357,
+        192367,
+        192375,
+        192377,
+        192378,
+        192380,
+        192381,
+        192383,
+        192385,
+        192386,
+        192387,
+        192395,
+        192399,
+        192400,
+        192401,
+        192402,
+        192404,
+        192405,
+        192413,
+        192414,
+        192416,
+        192418,
+        192420,
+        192433,
+        192434,
+        192435,
+        192444,
+        192445,
+        192446,
+        192448,
+        192457,
+        192472,
+        192475,
+        192476,
+        192480,
+        192482,
+        192487,
+        192489,
+        192492,
+        192502,
+        192508,
+        192509,
+        192510,
+        192511,
+        192513,
+        192515,
+        192516,
+        192529,
+        192552,
+        192554,
+        192565,
+        192574,
+        192578,
+        192579,
+        192708,
+        192710,
+        192713,
+        192718,
+        192721,
+        192738,
+        192739,
+        192741,
+        192760,
+        192761,
+        193029,
+        193036,
+        193038,
+        193041,
+        193067,
+        193076,
+        193077,
+        193102,
+        193115,
+        193121,
+        193122,
+        193124,
+        193144,
+        193192,
+        193197,
+        193198,
+        193199,
+        193202,
+        193206,
+        193289,
+        193300,
+        193302,
+        193303,
+        193306,
+        193316,
+        193318,
+        193319,
+        193396,
+        193398,
+        193399,
+        193416,
+        193417,
+        193418,
+        193419,
+        193427,
+        193428,
+        193437,
+        193442,
+        193444,
+        193448,
+        193449,
+        193451,
+        193456,
+        193459,
+        193470,
+        193471,
+        193473,
+        193480,
+        193492,
+        193509,
+        193513,
+        193514,
+        193515,
+        193518,
+        193519,
+        193527,
+        193533,
+        193534,
+        193557,
+        193563,
+        193570,
+        193573,
+        193574,
+        193582,
+        193583,
+        193592,
+        193594,
+        193595,
+        193596,
+        193601,
+        193669,
+        193672,
+        193677,
+        193679,
+        193687,
+        193688,
+        193692,
+        193697,
+        193698,
+        193712,
+        193724,
+        193725,
+        193728,
+        193729,
+        193733,
+        193737,
+        193752,
+        193759,
+        193764,
+        193769,
+        193771,
+        193781,
+        193790,
+        193795,
+        193863,
+        193864,
+        193871,
+        193874,
+        193875,
+        193888,
+        193892,
+        193901,
+        193902,
+        193906,
+        193908,
+        193932,
+        193937,
+        193957,
+        193975,
+        193982,
+        193983,
+        193984
+      ],
+      "status": "ok",
+      "support_uvi_median": 1.0541200022639123,
+      "support_uvi_range": [
+        0.5144143051088012,
+        1.4325349466896367
+      ],
+      "uvi": 1.2315250925847405,
+      "valid_cells": 241,
+      "valid_date": "2026-12-31"
+    },
+    {
+      "aggregation": "p90_of_native_cell_daily_maxima",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 1,
+      "location": {
+        "altitude_m": 3000.0,
+        "bbox": [
+          7.0,
+          45.9,
+          8.4,
+          46.4
+        ],
+        "boundary_source": "Box aus dem icon-uv-Kartenbeispiel",
+        "id": "walliser_alpen_3000",
+        "kind": "region_altitude",
+        "label": "Walliser Alpen"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T10:30:00.000000000Z",
+        "2026-12-31T13:00:00.000000000Z"
+      ],
+      "quality_flag": 69,
+      "reasons": [],
+      "selected_cells": 158,
+      "source_cells": [
+        186822,
+        186823,
+        192110,
+        192111,
+        192282,
+        192283,
+        192307,
+        192324,
+        192331,
+        192337,
+        192362,
+        192363,
+        192364,
+        192369,
+        192371,
+        192421,
+        192424,
+        192426,
+        192431,
+        192437,
+        192438,
+        192451,
+        192469,
+        192470,
+        192571,
+        192661,
+        192670,
+        192673,
+        193033,
+        193049,
+        193050,
+        193053,
+        193055,
+        193061,
+        193069,
+        193070,
+        193075,
+        193080,
+        193081,
+        193085,
+        193094,
+        193097,
+        193099,
+        193100,
+        193106,
+        193107,
+        193128,
+        193132,
+        193134,
+        193135,
+        193137,
+        193139,
+        193143,
+        193154,
+        193164,
+        193165,
+        193169,
+        193180,
+        193181,
+        193184,
+        193185,
+        193186,
+        193187,
+        193188,
+        193189,
+        193190,
+        193195,
+        193209,
+        193214,
+        193216,
+        193223,
+        193225,
+        193226,
+        193229,
+        193233,
+        193236,
+        193238,
+        193241,
+        193242,
+        193243,
+        193245,
+        193246,
+        193247,
+        193251,
+        193252,
+        193254,
+        193255,
+        193259,
+        193264,
+        193265,
+        193266,
+        193267,
+        193274,
+        193275,
+        193604,
+        193605,
+        193606,
+        193611,
+        193616,
+        193618,
+        193619,
+        193620,
+        193623,
+        193636,
+        193637,
+        193638,
+        193639,
+        193640,
+        193641,
+        193645,
+        193646,
+        193647,
+        193648,
+        193649,
+        193650,
+        193651,
+        193656,
+        193657,
+        193658,
+        193660,
+        193661,
+        193662,
+        193664,
+        193665,
+        193676,
+        193681,
+        193682,
+        193683,
+        193701,
+        193707,
+        193711,
+        193717,
+        193718,
+        193719,
+        193720,
+        193721,
+        193727,
+        193801,
+        193815,
+        193818,
+        193821,
+        193824,
+        193825,
+        193826,
+        193843,
+        193860,
+        193911,
+        193912,
+        193914,
+        193916,
+        193918,
+        193919,
+        193925,
+        193927,
+        193977,
+        193985,
+        193986,
+        193987
+      ],
+      "status": "ok",
+      "support_uvi_median": 1.1130740259315992,
+      "support_uvi_range": [
+        0.5382290587219066,
+        1.3927665052939513
+      ],
+      "uvi": 1.239517597221406,
+      "valid_cells": 158,
+      "valid_date": "2026-12-31"
+    },
+    {
+      "aggregation": "adjusted_point_daily_maximum",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 1,
+      "location": {
+        "altitude_m": 721.0,
+        "id": "brig",
+        "kind": "point",
+        "label": "Brig",
+        "latitude": 46.317009,
+        "longitude": 7.994198,
+        "treatment": "adjusted"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T12:00:00.000000000Z",
+        "2026-12-31T12:00:00.000000000Z"
+      ],
+      "peak_window_start_utc": "2026-12-31T12:00:00.000000000Z",
+      "quality_flag": 84,
+      "reasons": [],
+      "selected_cells": 1,
+      "source_cells": [
+        192462
+      ],
+      "source_point": {
+        "altitude_difference_m": 141.1144242286682,
+        "altitude_m": 862.1144242286682,
+        "cell": 192462,
+        "latitude": 46.31463623046875,
+        "longitude": 8.007229208946228
+      },
+      "status": "ok",
+      "support_uvi_median": 0.61994722826385,
+      "support_uvi_range": [
+        0.61994722826385,
+        0.61994722826385
+      ],
+      "uvi": 0.61994722826385,
+      "valid_cells": 1,
+      "valid_date": "2026-12-31"
+    },
+    {
+      "aggregation": "adjusted_point_daily_maximum",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 1,
+      "location": {
+        "altitude_m": 484.0,
+        "id": "sion",
+        "kind": "point",
+        "label": "Sion",
+        "latitude": 46.226589,
+        "longitude": 7.353846,
+        "treatment": "adjusted"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T10:30:00.000000000Z",
+        "2026-12-31T10:30:00.000000000Z"
+      ],
+      "peak_window_start_utc": "2026-12-31T10:30:00.000000000Z",
+      "quality_flag": 84,
+      "reasons": [],
+      "selected_cells": 1,
+      "source_cells": [
+        193344
+      ],
+      "source_point": {
+        "altitude_difference_m": 85.23942422866821,
+        "altitude_m": 569.2394242286682,
+        "cell": 193344,
+        "latitude": 46.22332763671875,
+        "longitude": 7.361721396446228
+      },
+      "status": "ok",
+      "support_uvi_median": 0.5464368811512608,
+      "support_uvi_range": [
+        0.5464368811512608,
+        0.5464368811512608
+      ],
+      "uvi": 0.5464368811512608,
+      "valid_cells": 1,
+      "valid_date": "2026-12-31"
+    },
+    {
+      "aggregation": "adjusted_point_daily_maximum",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 0,
+      "location": {
+        "altitude_m": 405.0,
+        "id": "zuerich",
+        "kind": "point",
+        "label": "Z\u00fcrich",
+        "latitude": 47.383949,
+        "longitude": 8.530146,
+        "treatment": "adjusted"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T10:30:00.000000000Z",
+        "2026-12-31T10:30:00.000000000Z"
+      ],
+      "peak_window_start_utc": "2026-12-31T10:30:00.000000000Z",
+      "quality_flag": 84,
+      "reasons": [],
+      "selected_cells": 1,
+      "source_cells": [
+        196564
+      ],
+      "source_point": {
+        "altitude_difference_m": 13.989424228668213,
+        "altitude_m": 418.9894242286682,
+        "cell": 196564,
+        "latitude": 47.37860107421875,
+        "longitude": 8.533596396446228
+      },
+      "status": "ok",
+      "support_uvi_median": 0.45460984007275496,
+      "support_uvi_range": [
+        0.45460984007275496,
+        0.45460984007275496
+      ],
+      "uvi": 0.45460984007275496,
+      "valid_cells": 1,
+      "valid_date": "2026-12-31"
+    },
+    {
+      "aggregation": "adjusted_point_daily_maximum",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 1,
+      "location": {
+        "altitude_m": 541.0,
+        "id": "bern",
+        "kind": "point",
+        "label": "Bern",
+        "latitude": 46.948997,
+        "longitude": 7.437128,
+        "treatment": "adjusted"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T12:00:00.000000000Z",
+        "2026-12-31T12:00:00.000000000Z"
+      ],
+      "peak_window_start_utc": "2026-12-31T12:00:00.000000000Z",
+      "quality_flag": 84,
+      "reasons": [],
+      "selected_cells": 1,
+      "source_cells": [
+        191651
+      ],
+      "source_point": {
+        "altitude_difference_m": 2.989424228668213,
+        "altitude_m": 543.9894242286682,
+        "cell": 191651,
+        "latitude": 46.95306396484375,
+        "longitude": 7.449612021446228
+      },
+      "status": "ok",
+      "support_uvi_median": 0.6335703551698261,
+      "support_uvi_range": [
+        0.6335703551698261,
+        0.6335703551698261
+      ],
+      "uvi": 0.6335703551698261,
+      "valid_cells": 1,
+      "valid_date": "2026-12-31"
+    },
+    {
+      "aggregation": "adjusted_point_daily_maximum",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 1,
+      "location": {
+        "altitude_m": 245.0,
+        "id": "basel",
+        "kind": "point",
+        "label": "Basel",
+        "latitude": 47.557598,
+        "longitude": 7.592385,
+        "treatment": "adjusted"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T11:15:00.000000000Z",
+        "2026-12-31T11:15:00.000000000Z"
+      ],
+      "peak_window_start_utc": "2026-12-31T11:15:00.000000000Z",
+      "quality_flag": 84,
+      "reasons": [],
+      "selected_cells": 1,
+      "source_cells": [
+        150923
+      ],
+      "source_point": {
+        "altitude_difference_m": 27.114424228668213,
+        "altitude_m": 272.1144242286682,
+        "cell": 150923,
+        "latitude": 47.55194091796875,
+        "longitude": 7.601467490196228
+      },
+      "status": "ok",
+      "support_uvi_median": 0.5057263334413529,
+      "support_uvi_range": [
+        0.5057263334413529,
+        0.5057263334413529
+      ],
+      "uvi": 0.5057263334413529,
+      "valid_cells": 1,
+      "valid_date": "2026-12-31"
+    },
+    {
+      "aggregation": "adjusted_point_daily_maximum",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 1,
+      "location": {
+        "altitude_m": 376.0,
+        "id": "genf",
+        "kind": "point",
+        "label": "Genf",
+        "latitude": 46.205872,
+        "longitude": 6.142105,
+        "treatment": "adjusted"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T12:00:00.000000000Z",
+        "2026-12-31T12:00:00.000000000Z"
+      ],
+      "peak_window_start_utc": "2026-12-31T12:00:00.000000000Z",
+      "quality_flag": 84,
+      "reasons": [],
+      "selected_cells": 1,
+      "source_cells": [
+        182817
+      ],
+      "source_point": {
+        "altitude_difference_m": 33.86442422866821,
+        "altitude_m": 409.8644242286682,
+        "cell": 182817,
+        "latitude": 46.21282958984375,
+        "longitude": 6.132229208946228
+      },
+      "status": "ok",
+      "support_uvi_median": 0.7601557970317027,
+      "support_uvi_range": [
+        0.7601557970317027,
+        0.7601557970317027
+      ],
+      "uvi": 0.7601557970317027,
+      "valid_cells": 1,
+      "valid_date": "2026-12-31"
+    },
+    {
+      "aggregation": "adjusted_point_daily_maximum",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 0,
+      "location": {
+        "altitude_m": 277.0,
+        "id": "lugano",
+        "kind": "point",
+        "label": "Lugano",
+        "latitude": 46.00806,
+        "longitude": 8.952294,
+        "treatment": "adjusted"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T13:00:00.000000000Z",
+        "2026-12-31T13:00:00.000000000Z"
+      ],
+      "peak_window_start_utc": "2026-12-31T13:00:00.000000000Z",
+      "quality_flag": 84,
+      "reasons": [],
+      "selected_cells": 1,
+      "source_cells": [
+        189725
+      ],
+      "source_point": {
+        "altitude_difference_m": 56.98942422866821,
+        "altitude_m": 333.9894242286682,
+        "cell": 189725,
+        "latitude": 46.01165771484375,
+        "longitude": 8.954494833946228
+      },
+      "status": "ok",
+      "support_uvi_median": 0.37403268938024864,
+      "support_uvi_range": [
+        0.37403268938024864,
+        0.37403268938024864
+      ],
+      "uvi": 0.37403268938024864,
+      "valid_cells": 1,
+      "valid_date": "2026-12-31"
+    },
+    {
+      "aggregation": "adjusted_point_daily_maximum",
+      "category": "low",
+      "day": 3,
+      "display_uvi": 1,
+      "location": {
+        "altitude_m": 1557.0,
+        "id": "davos",
+        "kind": "point",
+        "label": "Davos",
+        "latitude": 46.792931,
+        "longitude": 9.820781,
+        "treatment": "adjusted"
+      },
+      "peak_window_start_range_utc": [
+        "2026-12-31T11:10:00.000000000Z",
+        "2026-12-31T11:10:00.000000000Z"
+      ],
+      "peak_window_start_utc": "2026-12-31T11:10:00.000000000Z",
+      "quality_flag": 84,
+      "reasons": [],
+      "selected_cells": 1,
+      "source_cells": [
+        143496
+      ],
+      "source_point": {
+        "altitude_difference_m": 160.4894242286682,
+        "altitude_m": 1717.4894242286682,
+        "cell": 143496,
+        "latitude": 46.79290771484375,
+        "longitude": 9.830471396446228
+      },
+      "status": "ok",
+      "support_uvi_median": 1.000933629563418,
+      "support_uvi_range": [
+        1.000933629563418,
+        1.000933629563418
+      ],
+      "uvi": 1.000933629563418,
+      "valid_cells": 1,
+      "valid_date": "2026-12-31"
     }
   ],
-  "input_sha256": "114ff00f048b8af32aa7ed2171f28a216e4ff06cc80d5d927b778bd2ebcca970",
-  "issued_at": "2026-12-27T11:26:00+00:00",
+  "input_sha256": "4edf01225a09500dbd758bc1b691f0972028150f5695c8f307599f262712f655",
+  "issued_at": "2026-12-28T13:41:00+00:00",
   "peak_definition": "maximum_30min_mean_on_5min_grid_hourly_cloud_reconstruction",
   "qualification": "experimental; site/regime skill must be assessed separately",
   "radiation_table_sha256": "a33db2d4b2806f216eef356c761460383bb4a9fca53e3b958715bc12e6d6dcba",
   "schema": "daily-uv",
   "sources": {
     "cams": {
-      "age_hours": 23.433333333333334,
-      "reference_time": "2026-12-26T12:00:00+00:00"
+      "age_hours": 25.683333333333334,
+      "reference_time": "2026-12-27T12:00:00+00:00"
     },
     "icon": {
-      "age_hours": 11.433333333333334,
-      "reference_time": "2026-12-27T00:00:00+00:00"
+      "age_hours": 13.683333333333334,
+      "reference_time": "2026-12-28T00:00:00+00:00"
     }
   },
   "temporal_limitation": "hourly cloud state; solar evolution reconstructed at five-minute midpoints",
   "timezone": "Europe/Zurich",
   "uv_geometry": "ambient_horizontal",
   "valid_dates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ]
 }
